@@ -5,8 +5,8 @@
 %global debug_package %{nil}
 
 Name:           gtw
-Version:        0.2.6
-Release:        2%{?dist}
+Version:        0.2.7
+Release:        1%{?dist}
 Summary:        Wikipedia in your terminal
 
 # After the first successful build, put the combined license expression from
@@ -59,6 +59,9 @@ install -Dpm 0755 target/release/%{name} %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Wed Dec 16 2026  Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.7-1
+- Release gtw 0.2.7
+
 * Tue Dec 15 2026  Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.6-2
 - gtw 0.2.6 release; drop fix-badge-bg.patch (fixed upstream)
 
