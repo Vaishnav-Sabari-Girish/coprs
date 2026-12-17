@@ -65,5 +65,8 @@ install -Dpm 0755 target/release/gtm  %{buildroot}%{_bindir}/gtm
 %{_bindir}/gtm
 
 %changelog
-* Sun Dec 13 2026 Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.99-2
+* Thu Dec 17 2026  Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.99-2
+- Update spec file
+
+* Sun Dec 13 2026 Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.99-1
 - Initial COPR package
