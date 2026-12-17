@@ -5,7 +5,7 @@
 %global debug_package %{nil}
 
 # gtm client features.
-%global cargo_features gtm/mpris,gtm/pulseaudio
+%global cargo_features mpris,pulseaudio
 
 Name:           gtm
 Version:        0.2.99
