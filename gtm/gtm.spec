@@ -9,7 +9,7 @@
 
 Name:           gtm
 Version:        0.2.99
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Feature rich terminal audio player with a background daemon
 
 # After the first successful build, put the combined license expression from
@@ -65,5 +65,5 @@ install -Dpm 0755 target/release/gtm  %{buildroot}%{_bindir}/gtm
 %{_bindir}/gtm
 
 %changelog
-* Sun Dec 13 2026 Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.3.0-1
+* Sun Dec 13 2026 Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.99-2
 - Initial COPR package
