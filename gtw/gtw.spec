@@ -5,7 +5,7 @@
 %global debug_package %{nil}
 
 Name:           gtw
-Version:        0.2.7
+Version:        0.2.8
 Release:        1%{?dist}
 Summary:        Wikipedia in your terminal
 
@@ -59,6 +59,9 @@ install -Dpm 0755 target/release/%{name} %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Thu Dec 17 2026  Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com>
+- Release 0.2.8
+
 * Wed Dec 16 2026  Vaishnav Sabari Girish <vaishnav.sabari.girish@gmail.com> - 0.2.7-1
 - Release gtw 0.2.7
 
